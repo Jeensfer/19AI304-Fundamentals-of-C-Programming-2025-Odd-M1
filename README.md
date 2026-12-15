@@ -47,6 +47,7 @@ int main()
 ```
 
 ### Output:
+<img width="304" height="258" alt="image" src="https://github.com/user-attachments/assets/334997e4-7c8d-4e2b-ae4d-47719b4a74b1" />
 
 
 ### Result:
@@ -94,6 +95,7 @@ int main()
 
 ### Output:
 
+<img width="268" height="109" alt="image" src="https://github.com/user-attachments/assets/8304334e-7837-4cd0-b193-2d9dd29859a1" />
 
 ### Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -141,6 +143,7 @@ int main()
 ```
 
 ### Output:
+<img width="204" height="158" alt="image" src="https://github.com/user-attachments/assets/bb1834bc-503b-4aa5-9c93-9c7dc56b1b05" />
 
 
 ### Result:
@@ -225,6 +228,7 @@ int main()
 ```
 
 ### Output:
+<img width="281" height="457" alt="image" src="https://github.com/user-attachments/assets/2bf8f0a5-139b-4b0b-8c6b-1c6b0984601e" />
 
 
 ### Result:
@@ -298,6 +302,7 @@ int main()
 ```
 
 ### Output:
+<img width="226" height="120" alt="image" src="https://github.com/user-attachments/assets/612bcb70-e7ac-4194-9971-a7cdacbfea5b" />
 
 
 ### Result:
